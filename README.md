@@ -3,7 +3,7 @@
 A Python Playwright script to automate viewing and progressing through lecture videos on the VTU online platform.
 
 > [!WARNING]
-> The VTU site is often very buggy, slow, and throws random 500 server errors. The script is designed to catch these and retry, but it may still skip ahead or fail on occasion. **Always re-run the script 3-4 times** to ensure everything is fully completed. Do not just assume it finished flawlessly on the first try!
+> The VTU site is often very buggy, slow, and throws random 500 server errors. The script is designed to catch these and retry, but it may still skip ahead or fail on occasion. **Always re-run the script 3-4 times** to ensure everything is fully completed. Do not just assume it finished flawlessly on the first try! And it is also designed to skip the already completed ones so no issues with rewatching shit again when re-running
 
 ## Setup
 
