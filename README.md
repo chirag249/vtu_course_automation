@@ -22,7 +22,7 @@ A Python Playwright script to automate viewing and progressing through lecture v
 
 The script relies on a predefined list of lectures grouped by their week. Because the VTU platform doesn't use a uniform naming scheme, you must specify the exact week number and the exact lecture string as it appears on the page.
 
-In `auto_player.py` (or `auto_player2.py`), update the `LECTURES` array with tuples containing `("WEEK_NUMBER", "LECTURE_NAME")`. 
+In `auto_player.py`, update the `LECTURES` array with tuples containing `("WEEK_NUMBER", "LECTURE_NAME")`. 
 
 For example, if Week 03 contains "Lecture 2 Experimental Methodology", you add:
 ```python
@@ -42,3 +42,5 @@ python auto_player.py
 ```
 
 The script will automatically log in, navigate to your course, detect which lectures have already been completed, and stream the remaining lectures at 2x speed (with audio muted and resolution lowered to save bandwidth).
+
+Also you can many scripts with 3 weeks worth of content to cover in each file and run them simultanously to get the shit done faster.
